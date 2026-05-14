@@ -1,0 +1,21 @@
+[project]
+name = "fapi-kr4"
+version = "0.1.0"
+description = "FastAPI control work 4"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "alembic",
+    "pydantic[email]",
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+    "Faker",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["11.1/tests", "11.2/tests"]
+asyncio_mode = "auto"
+pythonpath = ["."]
